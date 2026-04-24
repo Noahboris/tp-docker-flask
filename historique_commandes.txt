@@ -1,0 +1,10 @@
+    1  docker bluid -t noaho-flask-app
+    2  docker build -t noaho-flask-app 
+    3  docker build -t noaho-flask-app .
+    4  docker run -d -p 5000:5000 noaho-flask-app
+    5  docker login
+    6  docker tag noaho-flask-app Noahboris/noaho-flask-app
+    7  docker push Noahboris/noaho-flask-app
+    8  docker tag noaho-flask-app noahboris/noaho-flask-app
+    9  docker push noahboris/noaho-flask-app
+   10  history > historique_commandes.txt
